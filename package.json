@@ -1,0 +1,13 @@
+{
+  "name": "ai-chatbot-microservice",
+  "version": "1.0.0",
+  "description": "Multi-Tenant AI Chatbot Microservice",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "body-parser": "^1.19.0"
+  }
+}
